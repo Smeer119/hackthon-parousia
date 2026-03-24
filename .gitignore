@@ -1,0 +1,7 @@
+node_modules/
+.next/
+__pycache__/
+*.pkl
+*.log
+.env
+.DS_Store
